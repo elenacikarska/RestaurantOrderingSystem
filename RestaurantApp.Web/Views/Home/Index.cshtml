@@ -1,0 +1,16 @@
+﻿
+@{
+    ViewData["Title"] = "Welcome";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-4">Welcome to our <span class="text-primary">E-Restaurant</span> 🍕</h1>
+    <p class="lead">Order your favorite meals online with just a few clicks.</p>
+
+    <div class="mt-4">
+        <a asp-controller="Orders" asp-action="Create" class="btn btn-lg btn-success">
+            Make Order
+        </a>
+    </div>
+</div>
